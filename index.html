@@ -10,39 +10,41 @@
     <title>Assignment-02</title>
 </head>
 <body class="bg-[#F5F8FF]">
-    <header class="max-w-[1140px] mx-auto mt-[30px]">
-        <nav class="flex justify-between items-center">
+    <header class="max-w-[71.25rem] mx-auto mt-[30px]"> 
+        <nav class="flex justify-between items-center 
+        mx-4 mt-4 sm:mx-0 sm:mt-0 ">
             <div>
                 <img src="assets/logo.png" alt="logo">
             </div>
             <div>
                 <ul class="flex gap-[48px] font-roboto text-lg">
-                    <li class="text-[#252432] font-bold">Home</li>
-                    <li class="text-[#8987A1]">Shop</li>
-                    <li class="text-[#8987A1]">About us</li>
+                    <li class="text-[#252432] font-bold hidden sm:list-item">Home</li>
+                    <li class="text-[#8987A1] hidden sm:list-item">Shop</li>
+                    <li class="text-[#8987A1] hidden sm:list-item">About us</li>
                     <li class="text-black font"><i class="fa-solid fa-cart-arrow-down"></i>Cart ($56)</li>
                 </ul>
             </div>
         </nav>
-        <section class="grid grid-cols-2 mt-[206px] items-end">
-            <div>
-                <h3 class="font-noto font-bold text-[65px] text-[#E95A08]">
+        <section class="flex flex-col sm:grid sm:grid-cols-2 mt-7 sm:mt-[206px] items-end
+        ">
+            <div class="order-2 sm:order-1 mt-7 mx-4 sm:mx-0">
+                <h3 class="font-noto font-bold text-[24px] sm:text-[65px] text-[#E95A08]">
                     <span class="text-black">ALWAYS</span> FRESH <br>
                     FLOWERS
                 </h3>
-                <p class="font-inter text-[22px] text-black/50">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh flowers that are perfect for any occasion. </p>
+                <p class="font-inter  text-[14px] sm:text-[22px] text-black/50 mt-4 sm:mt-0">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh flowers that are perfect for any occasion. </p>
             </div>
-            <div>
+            <div class="order-1 sm:order-2">
                 <img src="assets/hero-flower.png" alt="hero">
             </div>
         </section>
     </header>
-    <main class="max-w-[1140px] mx-auto">
-       <section class="mt-[120px]">
-            <h3 class="font-noto font-bold text-[50px] text-[#E95A08] text-center">Our <span class="text-black">Plants</span></h3>
-            <p class="font-inter text-[22px] text-black/50 max-w-[888px] text-center mx-auto">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</p>
+    <main class="max-w-[1140px] mx-auto ">
+       <section class="mt-[65px] sm:mt-[120px]">
+            <h3 class="font-noto font-bold text-[24px] sm:text-[50px] text-[#E95A08] text-center">Our <span class="text-black">Plants</span></h3>
+            <p class="font-inter text-[14px] sm:text-[22px] text-black/50 max-w-[888px] text-center px-7 sm:mx-auto mt-4 sm:mt-0">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</p>
             
-            <div class="mt-[50px] grid grid-cols-4 gap-5">
+            <div class="mt-[50px] mx-4.25 sm:mx-0 grid grid-cols-2  sm:grid-cols-4 gap-5">
                 <div>
                     <img src="assets/sample-flower-image.png" alt="sample">
 
@@ -169,14 +171,14 @@ cursor-pointer">ADD TO CART</button>
             </div>
         
        </section>
-       <section class="mt-[210px] grid grid-cols-2 gap-[65px] items-center">
+       <section class="mt-10 sm:mt-[210px] mx-4.25 sm:mx-0 sm:grid sm:grid-cols-2  gap-[65px] items-center ">
             <div class="flex">
                 <img src="assets/flower-store.png">
-                <img class="w-55/100 h-50/100 mt-[-132px] ml-[-190px] animate-[spin_24s_linear_infinite]" src="assets/trusted-badge.png">
+                <img class="w-55/100 h-50/100 mt-[-132px] ml-[-190px] animate-[spin_15s_linear_infinite] hidden sm:block" src="assets/trusted-badge.png">
             </div>
             <div>
-                <h3 class="font-noto font-bold text-[50px] text-black mb-5">Flower & Plants Lover</h3>
-                <div class="font-inter text-[22px] text-black/50">
+                <h3 class="font-noto font-bold text-[24px] sm:text-[50px] text-black mb-5 mt-4.5 sm:mt-0">Flower & Plants Lover</h3>
+                <div class="font-inter text-[14px] sm:text-[22px] text-black/50">
                     <ul class="list-disc grid gap-5 ml-[25px]">
                         <li >Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</li>
                         <li>Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</li>
@@ -186,26 +188,26 @@ cursor-pointer">ADD TO CART</button>
             </div>
        </section>
        
-       <section class="mt-[120px] mb-[120px]">
-            <h3 class="font-noto font-bold text-[50px] text-[#E95A08] text-center mb-4">Latest <span class="text-black">Deals</span></h3>
+       <section class="mt-[140px] sm:mt-[120px] mb-[120px] ">
+            <h3 class="font-noto font-bold text-[24px] sm:text-[50px] text-[#E95A08] text-center mb-4">Latest <span class="text-black">Deals</span></h3>
 
-            <p class="font-inter text-[22px] text-black/50 max-w-[888px] text-center mx-auto mb-30">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</p>
+            <p class="font-inter text-[14px] sm:text[22px] text-black/50 max-w-[888px] text-center mx-auto mb-[50px] sm:mb-30 px-7 sm:px-0">Indulge your senses with the beauty and fragrance of our fresh flower shop. From classic roses to exotic blooms, we offer a wide variety of fresh.</p>
 
-        <div class="flex gap-[28px]">
+        <div class="flex flex-col  sm:flex-row  gap-[28px] ">
 
 
-            <div class="flex flex-col gap-[25px]">
-             <div class="relative w-full max-w-sm aspect-video">
-                <img class="w-full h-full object-cover rounded-lg" src="assets/deal-bloom.png" alt="bloom">
-            <div class="absolute inset-0 flex flex-col justify-center items-center">
+            <div class="flex flex-col gap-[25px] px-4 mx-auto sm:mx-0 sm:px-0">
+             <div class="relative w-full max-w-[24rem] aspect-video ">
+                <img class="w-full h-full object-cover rounded-lg  " src="assets/deal-bloom.png" alt="bloom">
+            <div class="absolute inset-0 flex flex-col justify-center items-center bg-[#000000]/40 rounded-lg ">
                 <h3 class="font-noto font-bold text-white text-[20px]  ">60% Off | Bloom Plant</h3>
                 <div><a href="" class="underline  font-semibold font-inter text-white ">Shop Now</a>
                 </div>
             </div>
             </div>
-            <div class="relative w-full max-w-sm aspect-video">
+            <div class="relative w-full max-w-[24rem] aspect-video">
                 <img class="w-full h-full object-cover rounded-lg" src="assets/deal-ana.png" alt="bloom">
-            <div class="absolute inset-0 flex flex-col justify-center items-center">
+            <div class="absolute inset-0 flex flex-col justify-center items-center bg-[#000000]/40 rounded-lg">
                 <h3 class="font-noto font-bold text-white text-[20px]  ">30% Off | Ana Plant</h3>
                 <div><a href="" class="underline  font-semibold font-inter text-white ">Shop Now</a>
                 </div>
@@ -213,11 +215,11 @@ cursor-pointer">ADD TO CART</button>
             </div>
         </div>
 
-        <div class="relative w-full max-w-[47.0625rem] aspect-[753/423]">
+        <div class="relative w-full max-w-[47.0625rem] aspect-[753/423] bg-red px-4 sm:px-0">
             <img class="w-full h-full object-cover rounded-lg" src="assets/deal-zabo.png" alt="">
-            <div class="absolute inset-0 flex flex-col justify-center text-center items-center">
-                <h3 class="font-noto font-bold text-white text-[40px]  ">25% Off | Zabo Plant</h3>
-                <div><a href="" class="underline  font-semibold font-inter text-white text-[28px]">Shop Now</a>
+            <div class="absolute inset-0 flex flex-col justify-center text-center items-center bg-[#000000]/40 rounded-lg mx-4 sm:mx-0 ">
+                <h3 class="font-noto font-bold text-white text-[20px] sm:text-[40px]  ">25% Off | Zabo Plant</h3>
+                <div><a href="" class="underline  font-semibold font-inter text-white text-[16px] sm:text-[28px]">Shop Now</a>
                 </div>
             </div>
         </div>
@@ -225,61 +227,30 @@ cursor-pointer">ADD TO CART</button>
 
         </div>
 
-
-           
-
-
-
-
-        <!-- <div class="flex gap-[30px]">
-
-            <div class="grid gap-[30px]">
-
-                <div class="bg-[url(/assets/deal-bloom.png)] rounded-2xl px-[128px] py-[65px] 
-                h-full text-center">
-                    <h3 class="font-noto font-bold text-white text-[20px]  ">60% Off | Bloom Plant</h3>
-                    <div><a href="" class="underline  font-semibold font-inter text-white ">Shop Now</a></div>
-                </div>
-                <div class="bg-[url(/assets/deal-ana.png)] rounded-2xl px-[47px] py-[65px]
-                h-full text-center">
-                    <h3 class="font-noto font-bold text-white text-[20px]  ">30% Off | Ana Plant</h3>
-                    <div><a href="" class="underline  font-semibold font-inter text-white ">Shop Now</a></div>
-                </div>
-
-                
-            </div>
-            <div class="bg-[url(/assets/deal-zabo.png)] rounded-2xl px-[128px] py-[162px]
-                h-full text-center">
-                <h3 class="font-noto font-bold text-white text-[40px]  ">25% Off | Zabo Plant</h3>
-                <div><a href="" class="underline  font-semibold font-inter text-white text-[28px] ">Shop Now</a></div>
-                
-            </div>
-
-            </div> -->
-       
-        
         </section>
 
        
     </main>
 
-    <section class="relative overflow-hidden h-[533px] ">
-        <img class="absolute  object-cover  w-full h-full" src="assets/news-letter-bg.png" alt="">
-            <div class="relative h-full z-10 pt-[193px]">
-                <h3 class="font-noto font-bold text-[50px] text-white text-center ">Join the colorful Bunch</h3>
+    <section class="relative overflow-hidden h-[276px] sm:h-[533px] mt-10 sm:mt-30">
+        <img class="absolute inset-0  object-cover  w-full h-full" src="assets/news-letter-bg.png" alt="">
+            <div class="relative h-full z-10 pt-[110px] sm:pt-[193px]">
+                <h3 class="font-noto font-bold text-[20px] sm:text-[50px] text-white text-center ">Join the colorful Bunch</h3>
 
-                <div class="flex items-center justify-center mt-[23px]">
-                <input class="w-[644px] bg-white text-black/50 py-[19px] pl-[22px]" type="email" name="" id="" placeholder="Write email">
-                <button class="font-inter font-semibold text-white px-[54px] py-[19px] bg-[#E95A08]">Subscribe</button>
+                <div class=" flex items-center justify-center mt-[23px]
+                px-[36px] sm:px-0 ">
+                <input class="max-w-[40.25rem]  bg-white text-black/50 py-3 sm:py-[19px] pl-[22px]" type="email" placeholder="Write email">
+                <button class=" font-inter font-semibold text-white px-[54px] py-3 sm:py-[19px] bg-[#E95A08]">Subscribe</button>
                 </div>
             </div>
        </section>
 
-    <footer class="max-w-[1140px] mx-auto mt-[50px] flex gap-[110px]">
+    <footer class=" sm:max-w-[1140px]  sm:mx-auto sm:items-start my-[50px] flex flex-col sm:flex sm:flex-row gap-5 sm:gap-[110px]
+    ml-5 ">
         <div>
             <img src="assets/logo.png">
             <p class="font-inter text-[22px] text-black/50 max-w-[330px] mt-4">Indulge your senses with the beauty and fragrance of our fresh flower shop</p>
-        </div>
+        </div >
         
         <div class="font-inter text-black/50">
             <ul class="grid gap-8">
@@ -301,7 +272,7 @@ cursor-pointer">ADD TO CART</button>
             </ul>
             </div>
         
-        <div class="flex gap-[30px]">
+        <div class="flex mt-5 sm:mt-0 gap-[30px]">
             <img class="w-[36px] h-[36px]" src="assets/icon-linkedin.png">
             <img class="w-[36px] h-[36px]" src="assets/icon-twitter.png">
             <img class="w-[36px] h-[36px]" src="assets/icon-facebook.png">
